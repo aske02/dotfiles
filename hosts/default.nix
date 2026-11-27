@@ -53,6 +53,17 @@
         ];
       };
 
+    kurai =
+      base
+      // {
+        target = "x86_64-linux";
+        config = "kurai";
+        hostname = "kurai";
+        extraModules = [
+          home-manager.nixosModules.home-manager
+        ];
+      };
+
     think =
       base
       // {
