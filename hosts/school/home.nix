@@ -2,6 +2,7 @@
   imports = [
     ../../home/shell
 
+    ../../home/programs/claude-code
     ../../home/programs/opencode
     ../../home/programs/t3code.nix
     ../../home/programs/zed

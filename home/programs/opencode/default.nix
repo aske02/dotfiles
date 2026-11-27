@@ -91,7 +91,7 @@ in {
       enable = true;
       package = opencode_pkg;
       settings =
-        lib.recursiveUpdate (import ./settings.nix {}) cfg.extraSettings;
+        lib.recursiveUpdate (import ./settings.nix {inherit lib;}) cfg.extraSettings;
     };
   };
 }
